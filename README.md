@@ -2,42 +2,36 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:E8A0BF,100:BA90C6&height=180&section=header&text=SW%2FAndy&fontSize=64&fontAlignY=40&animation=fadeIn" alt="SW/Andy" width="100%" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=E8A0BF&center=true&vCenter=true&width=620&lines=Robot+learning+%7C+Dexterous+manipulation;Building+async-pbt+for+RL-Games;CS+%40+HKUST+%C2%B7+Hong+Kong)](https://git.io/typing-svg)
+<p><strong>Software generalist</strong> · Systems, simulation &amp; data</p>
 
 </div>
 
 ### 👋 About Me
 
-- 🎓 Computer Science student at **HKUST**, Hong Kong
-- 🦾 Into **robot learning** — dexterous manipulation, sim-to-real, reinforcement learning
-- 🧪 Author of **[async-pbt](https://github.com/LCK-Andy/async-pbt)** — asynchronous population-based training for RL-Games
-- 🛠️ Low-level tinkerer — Git built from scratch in C++, OS and compiler experiments
-- 🤖 Previously built a gesture-guided robotic arm with Flutter + Apple LiDAR
-- 🎯 Currently teaching a **LEAP Hand** to reorient objects in Isaac Lab
-
-### 🛠️ Tech Stack
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,cpp,c,java,pytorch,opencv,ros,flutter,dart,cmake,linux,bash,git,github,githubactions&theme=dark&perline=8" alt="Python, C++, C, Java, PyTorch, OpenCV, ROS, Flutter, Dart, CMake, Linux, Bash, Git, GitHub, GitHub Actions" />
-</p>
-<p>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" />
-  <img src="https://img.shields.io/badge/Isaac_Lab-76B900?style=flat-square&logo=nvidia&logoColor=white" alt="Isaac Lab" />
-  <img src="https://img.shields.io/badge/RL--Games-E8A0BF?style=flat-square" alt="RL-Games" />
-</p>
-
-Currently working with **Isaac Lab** and **RL-Games**; also comfortable with **ROS 2** and a bit of **Flutter / Dart**.
+I'm Andy, a computer science student at **HKUST** in Hong Kong. I like taking things apart to see how they work, then using what I learn to build tools, analyse data, or prototype an app.
 
 ### 🚀 Selected Work
 
-| Project | What it is |
+| Area | Project |
 | :--- | :--- |
-| **[async-pbt](https://github.com/LCK-Andy/async-pbt)** | Async population-based training for RL-Games — checkpoint inheritance, bounded mutation, auditable selection |
-| **[LEAP Hand · Isaac Lab](https://github.com/LCK-Andy/LEAP_Hand_Isaac_Lab-dev)** | 1-axis in-hand reorientation using motor proprioception only — environment extension + sim-to-real deployment |
-| **[MyGit](https://github.com/LCK-Andy/MyGit)** | Git built from scratch in C++ — `init`, `add`, `commit`, `log`, `diff` |
-| **[Traffic Simulator](https://github.com/LCK-Andy/traffic_simulator)** | Traffic-flow simulator refactored around SOLID principles |
-| **[US Accident Analysis](https://github.com/LCK-Andy/COMP4651_Project_US_Accident_Analysis)** | 2016–2023 US traffic accident analysis — Miami tops 175k+ incidents |
+| Systems & developer tools | **[MyGit](https://github.com/LCK-Andy/MyGit)** — a small C++ implementation of Git to learn how objects, commits and the staging area work |
+| Simulation | **[Traffic Simulator](https://github.com/LCK-Andy/traffic_simulator)** — a Python model of traffic flow, vehicle behaviour and signal timing |
+| Data analysis | **[US Accident Analysis](https://github.com/LCK-Andy/COMP4651_Project_US_Accident_Analysis)** — a notebook-based analysis of US traffic accident data from 2016 to 2023 |
+| Machine learning tooling | **[async-pbt](https://github.com/LCK-Andy/async-pbt)** — an RL-Games package for sharing training checkpoints, tuning parameters and inspecting selection decisions |
+
+### 🛠️ Tech Stack
+
+- **Systems & tooling:** C++, C, CMake, Linux, Bash, Git, GitHub Actions
+- **App development:** Flutter, Dart, Java
+- **Data & ML:** Python, NumPy, Jupyter, PyTorch, OpenCV
+
+<p>
+  <img src="https://skillicons.dev/icons?i=cpp,c,cmake,linux,bash,git,githubactions,flutter,dart,java,python,pytorch,opencv&theme=dark&perline=7" alt="C++, C, CMake, Linux, Bash, Git, GitHub Actions, Flutter, Dart, Java, Python, PyTorch, OpenCV" />
+</p>
+
+### Personal Interest: Robotics
+
+I explore robotics as a personal interest, especially how robot hands learn to manipulate objects. My [LEAP Hand experiments](https://github.com/LCK-Andy/LEAP_Hand_Isaac_Lab-dev) are one example. I've also worked with ROS 2 and Isaac Lab.
 
 ### 📊 GitHub Stats
 
