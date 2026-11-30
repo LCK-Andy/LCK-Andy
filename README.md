@@ -47,7 +47,7 @@ Also comfortable with **ROS 2**, **Isaac Lab**, and a bit of **Flutter / Dart**.
 ### 📫 Connect
 
 <p>
-  <a href="mailto:li.ck811@gmail.com"><img src="https://img.shields.io/badge/Email-li.ck811%40gmail.com-E8A0BF?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:li.ck8819@gmail.com"><img src="https://img.shields.io/badge/Email-li.ck8819%40gmail.com-E8A0BF?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://github.com/LCK-Andy"><img src="https://img.shields.io/badge/GitHub-LCK--Andy-E8A0BF?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
