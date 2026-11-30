@@ -1,0 +1,1 @@
+The technology logos in these three SVG strips are from [Devicon 2.18.0](https://www.npmjs.com/package/devicon/v/2.18.0) and are distributed with [its MIT licence](LICENSE-Devicon.txt). The strips add a neutral background and preserve the original artwork. Product names and logos may be trademarks of their respective owners.
