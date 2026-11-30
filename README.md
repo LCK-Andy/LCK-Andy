@@ -18,10 +18,16 @@
 ### 🛠️ Tech Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,cpp,c,java,pytorch,opencv,cmake,linux,git,github&theme=dark" alt="Python, C++, C, Java, PyTorch, OpenCV, CMake, Linux, Git, GitHub" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,c,java,pytorch,opencv,ros,flutter,dart,cmake,linux,bash,git,github,githubactions&theme=dark&perline=8" alt="Python, C++, C, Java, PyTorch, OpenCV, ROS, Flutter, Dart, CMake, Linux, Bash, Git, GitHub, GitHub Actions" />
+</p>
+<p>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" />
+  <img src="https://img.shields.io/badge/Isaac_Lab-76B900?style=flat-square&logo=nvidia&logoColor=white" alt="Isaac Lab" />
+  <img src="https://img.shields.io/badge/RL--Games-E8A0BF?style=flat-square" alt="RL-Games" />
 </p>
 
-Also comfortable with **ROS 2**, **Isaac Lab**, and a bit of **Flutter / Dart**.
+Currently working with **Isaac Lab** and **RL-Games**; also comfortable with **ROS 2** and a bit of **Flutter / Dart**.
 
 ### 🚀 Selected Work
 
